@@ -1,5 +1,11 @@
 Welcome to the todo-mongo-graphql-server wiki!
 
+**How to start mongodb service**
+
+```
+sudo  service mongod start
+```
+
 
 **Query todo**
 ```
